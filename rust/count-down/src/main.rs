@@ -32,5 +32,7 @@ fn main() -> Status {
     }
 
     // https://uefi.org/specs/UEFI/2.10/08_Services_Runtime_Services.html#reset-system
-    runtime::reset(ResetType::SHUTDOWN, Status::SUCCESS, None)
+    runtime::reset(ResetType::SHUTDOWN, Status::SUCCESS, None);
+
+    unreachable!()
 }
