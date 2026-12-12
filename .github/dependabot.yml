@@ -4,8 +4,11 @@ updates:
     directory: "/rust"
     schedule:
       interval: "weekly"
-      day: "friday"
+    cooldown:
+      default-days: 7
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "monthly"
+    cooldown:
+      default-days: 7
